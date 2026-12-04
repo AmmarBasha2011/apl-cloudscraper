@@ -1,0 +1,20 @@
+{
+  "name": "cloudscraper",
+  "package": "cloudscraper",
+  "version": "1.0.0",
+  "title": "مكتبة cloudscraper — مكتبة cloudscraper للغة APL للغة APL",
+  "description": "مكتبة cloudscraper للغة APL. كلمات عربية للغة APL تلف حزمة cloudscraper.",
+  "entry": "cloudscraper_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cloudscraper"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cloudscraper"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cloudscraper"
+}
