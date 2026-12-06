@@ -1,0 +1,19 @@
+{
+ "lib": "cloudscraper",
+ "published_words": 76,
+ "published_funcs": 76,
+ "published_consts": 0,
+ "dropped_syntax": 5,
+ "dropped_paths": [
+  "cloudscraper.captcha.9kw.captchaSolver",
+  "cloudscraper.captcha.9kw.captchaSolver.checkErrorStatus",
+  "cloudscraper.captcha.9kw.captchaSolver.getCaptchaAnswer",
+  "cloudscraper.captcha.9kw.captchaSolver.requestJob",
+  "cloudscraper.captcha.9kw.captchaSolver.requestSolve"
+ ],
+ "reason": "path is not a valid Python expression (a module segment starting with a digit, or a path the parser rejects), so the word can never run",
+ "after_words": 71,
+ "after_funcs": 71,
+ "after_consts": 0,
+ "operation": "surgical drop, generated file edited in place, nothing else changed"
+}
