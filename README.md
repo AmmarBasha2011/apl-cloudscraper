@@ -24,7 +24,7 @@ pip install cloudscraper
 
 ## الكلمات اللي بتضيفها
 
-**76 عنصراً عربياً** (الدوال: 76، الثوابت: 0).
+**71 عنصراً عربياً** (الدوال: 71، الثوابت: 0).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -32,11 +32,6 @@ pip install cloudscraper
 | `كلاودسكرابير_سيفير_سويت_ادابتير_بروكسي_ماناجير_فور` | `cloudscraper.CipherSuiteAdapter.proxy_manager_for` | دالة |
 | `كلاودسكرابير_سيفير_سويت_ادابتير_وراب_سوكيت` | `cloudscraper.CipherSuiteAdapter.wrap_socket` | دالة |
 | `كلاودسكرابير_سيفير_سويت_ادابتير_ينيت_بولماناجير` | `cloudscraper.CipherSuiteAdapter.init_poolmanager` | دالة |
-| `كلاودسكرابير_كابتشا_9_كو_كابتشا_سولفير` | `cloudscraper.captcha.9kw.captchaSolver` | دالة |
-| `كلاودسكرابير_كابتشا_9_كو_كابتشا_سولفير_تشيك_خطأ_ستاتوس` | `cloudscraper.captcha.9kw.captchaSolver.checkErrorStatus` | دالة |
-| `كلاودسكرابير_كابتشا_9_كو_كابتشا_سولفير_جلب_كابتشا_انسوير` | `cloudscraper.captcha.9kw.captchaSolver.getCaptchaAnswer` | دالة |
-| `كلاودسكرابير_كابتشا_9_كو_كابتشا_سولفير_ريكويست_جوب` | `cloudscraper.captcha.9kw.captchaSolver.requestJob` | دالة |
-| `كلاودسكرابير_كابتشا_9_كو_كابتشا_سولفير_ريكويست_سولف` | `cloudscraper.captcha.9kw.captchaSolver.requestSolve` | دالة |
 | `كلاودسكرابير_كابتشا_كابتشا` | `cloudscraper.captcha.Captcha` | دالة |
 | `كلاودسكرابير_كابتشا_كابتشا_جلب_كابتشا_انسوير` | `cloudscraper.captcha.Captcha.getCaptchaAnswer` | دالة |
 | `كلاودسكرابير_كابتشا_كابتشا_ديناميك_يمبورت` | `cloudscraper.captcha.Captcha.dynamicImport` | دالة |
