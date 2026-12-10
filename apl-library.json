@@ -3,7 +3,7 @@
  "package": "cloudscraper",
  "version": "1.0.0",
  "title": "مكتبة cloudscraper للغة APL",
- "description": "مكتبة cloudscraper للغة APL. كلمات عربية للغة APL تلف حزمة cloudscraper.",
+ "description": "تجاوز حماية Cloudflare بأسماء عربية: محوّل حزم التشفير ومدير الوكيل.",
  "entry": "cloudscraper_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
